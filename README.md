@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, 👋
 
-<!--
-**garicito/Garicito** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I enjoy experimenting with small coding projects and learning new technologies.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🎮 Silly Number Guessing Game
+A small Python game where the computer generates a random number and the player tries to guess it.
+
+### 🔧 Device Sorting Tool (Experiment)
+A simple script idea to simulate sorting devices in a repair workflow.
+
+## Currently Learning
+- Python
+- Backend development
+- Data analysis
+
+GitHub: https://github.com/YOURUSERNAME
